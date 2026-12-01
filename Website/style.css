@@ -1,0 +1,231 @@
+#navbar {
+  height: 80px;
+  width: 100%;
+  background-color: rgb(64, 120, 7);
+  text-align: center;
+}
+
+#navbar a {
+  background-color: rgb(64, 120, 7);
+  color: #f2cc77;
+  text-decoration: none;
+  font-size: 32px;
+  display: inline-block;
+  margin-left: 50px;
+  padding: 20px;
+}
+
+#navbar a:hover {
+  color: black;
+  background-color: red;
+}
+
+body {
+  margin: 0;
+}
+
+.site_heading {
+  margin: 0;
+  padding: 16px;
+  text-align: center;
+  font-size: 32px;
+}
+
+.section {
+  padding: 16px;
+}
+
+.section h2 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+}
+
+.divider {
+  border-top: 1px solid #ccc;
+}
+
+#slider {
+  height: 450px;
+  width: 100%;
+  display: flex;
+  gap: 12px;
+}
+
+#left {
+  flex: 1;
+  height: 450px;
+  background-color: white;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+#left img {
+  height: 450px;
+  width: auto;
+  max-width: none;
+  display: block;
+}
+
+#right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#top {
+  flex: 1;
+  display: flex;
+  gap: 12px;
+}
+
+#top1,
+#top2,
+#bottom {
+  flex: 1;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+#top1 {
+  background-color: green;
+  color: white;
+}
+
+#top2 {
+  background-color: purple;
+  color: white;
+}
+
+#bottom {
+  background-color: #f2cc77;
+}
+
+.container {
+  background-color: #aeccae;
+  min-height: calc(100vh - 80px);
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+#login_form,
+#register_form {
+  background-color: green;
+  width: 300px;
+  height: auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 3px 4px 15px #fff;
+  border-top: 5px solid red;
+}
+
+#login_form input,
+#register_form input {
+  margin-top: 10px;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+#login_form label,
+#register_form label {
+  display: inline-block;
+  width: 100px;
+  color: white;
+}
+
+#register_form {
+  width: 400px;
+}
+
+#register_form label {
+  width: 160px;
+}
+
+#submit_btn {
+  width: 150px;
+  background-color: #ddd;
+  border: 1px solid #4b4b48;
+  border-radius: 15px;
+}
+
+#submit_btn:hover {
+  background-color: rgb(42, 185, 42);
+  cursor: pointer;
+}
+
+.title {
+  display: inline-block;
+  background-color: #4b4b48;
+}
+
+.feature_product {
+  display: flex;
+  width: 100%;
+  gap: 12px;
+}
+
+.product {
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.product span {
+  display: block;
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.product .title {
+  background-color: transparent;
+  padding: 5px;
+  font-weight: bold;
+}
+
+#profile {
+  background-color: green;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 3px 4px 15px #fff;
+  border-top: 5px solid red;
+}
+
+#profile_top {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+#profile label {
+  display: inline-block;
+  width: 100px;
+  color: white;
+}
+
+#profile input {
+  margin-top: 10px;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+#profile_pic {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
